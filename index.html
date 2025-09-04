@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio · Ana Cusi</title>
+  <meta name="description" content="Landing profesional: nombre y rol, objetivo, tecnologías, proyectos, intereses y contacto." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="app">
+    <aside class="sidebar" aria-label="Menú lateral">
+      <div class="brand">
+        <span class="corner tl" aria-hidden="true"></span>
+        <a class="brand-link" href="#home" aria-label="Ir a inicio"><span>M</span>enú</a>
+        <span class="corner br" aria-hidden="true"></span>
+      </div>
+      <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav" aria-label="Secciones">
+        <a class="nav-link active" href="#home" data-section="home" aria-current="page"><i class="fa" aria-hidden="true">🏠</i> <span>Home</span></a>
+        <a class="nav-link" href="#objetivo" data-section="objetivo"><i class="fa" aria-hidden="true">🎯</i> <span>Objetivo profesional</span></a>
+        <a class="nav-link" href="#tecnologias" data-section="tecnologias"><i class="fa" aria-hidden="true">🧩</i> <span>Tecnologías de interés</span></a>
+        <a class="nav-link" href="#proyectos" data-section="proyectos"><i class="fa" aria-hidden="true">💼</i> <span>Proyectos destacados</span></a>
+        <a class="nav-link" href="#intereses" data-section="intereses"><i class="fa" aria-hidden="true">🎧</i> <span>Interés/Hobbies</span></a>
+        <a class="nav-link" href="#contacto" data-section="contacto"><i class="fa" aria-hidden="true">💬</i> <span>Contacto</span></a>
+      </nav>
+    </aside>
+
+    <main id="contenido" class="main">
+      <section id="home" class="section hero" aria-label="Presentación">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container">
+          <div class="hero-grid">
+            <header>
+            <!--- <p class="eyebrow">Landing Page Design</p>--> 
+              <h1 class="display">
+                Hola, mi nombre es <span class="hand">Ana Cusi</span><br>
+                <small class="role">Yo soy <span class="accent">Ing. Sistemas</span></small>
+              </h1>
+              <p class="lead">Creo interfaces rápidas, accesibles y con foco en usabilidad.</p>
+              <div class="cta">
+                <a class="btn primary" href="#contacto">Contacto</a>
+                <a class="btn ghost" href="#proyectos">Proyectos</a>
+              </div>
+            </header>
+            <div class="visual" aria-hidden="true">
+              <div class="glow-sphere"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="objetivo" class="section objetivo" aria-label="Objetivo profesional">
+        <div class="container narrow">
+          <h2>- OBJETIVO PROFESIONAL</h2>
+          <h3>Mediano (6–12 m)</h3>
+          <ul class="about-list">
+            <li>Prácticas.</li>
+            <li>2–3 proyectos en GitHub.</li>
+            <li>Stack definido + certificación base (AWS/Azure/Scrum).</li>
+            <li>Inglés B2 (mini-charla técnica).</li>
+          </ul>
+          <h3>Largo (18–36 m)</h3>
+          <ul class="about-list">
+            <li>Graduarme y rol Jr. liderando 2 features.</li>
+            <li>Especialización (Cloud/Datos) + cert Associate.</li>
+            <li>Marca: portafolio, OSS, 1 charla/artículo.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="tecnologias" class="section tecnologias" aria-label="Tecnologías de interés">
+        <div class="container narrow">
+          <h2>Tecnologías de interés</h2>
+          <ul class="chips" role="list">
+            <li class="chip">HTML</li>
+            <li class="chip">CSS</li>
+            <li class="chip">JavaScript</li>
+            <li class="chip">Git/GitHub</li>
+            <li class="chip">Python</li>
+            <li class="chip">AWS (básico)</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="proyectos" class="section proyectos" aria-label="Proyectos destacados">
+        <div class="container narrow">
+          <h2>Proyectos destacados</h2>
+          <div class="grid cards">
+            <article class="card">
+              <h4>Landing Portfolio</h4>
+              <p>UI moderna con gradientes difusos, accesible y responsive.</p>
+              <a class="btn ghost" href="#" aria-label="Ver demo de Landing Portfolio">Ver demo</a>
+            </article>
+            <article class="card">
+              <h4>Jake-Prime</h4>
+              <p>Dispositivo electrónico para ayudar a los niños con disortografía.</p>
+              <a class="btn ghost" href="https://github.com/lulu1604/Jake-prime.git" target="_blank" rel="noopener" aria-label="Ver repositorio de Jake-Prime">Ver demo</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="intereses" class="section intereses" aria-label="Intereses y hobbies">
+        <div class="container narrow">
+          <h2>Intereses / Hobbies</h2>
+          <ul class="about-list">
+            <li>Robótica con OpenCV</li>
+            <li>Escuchar música</li>
+            <li>Programar en mis tiempos libres</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contacto" class="section contact" aria-label="Contacto">
+        <div class="container narrow">
+          <h2>Contacto</h2>
+          <p>
+            <strong>Email:</strong> <a href="mailto:22200284@ue.edu.pe">22200284@ue.edu.pe</a> ·
+            <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ana-luzmila-cusi-apomayta-296b9533a" target="_blank" rel="noopener">Perfil</a> ·
+            <strong>GitHub:</strong> <a href="https://github.com/lulu1604" target="_blank" rel="noopener">Repositorio</a>
+          </p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <small>© 2025 · Ana Cusi · Hecho con HTML, CSS y JS.</small>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
